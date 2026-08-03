@@ -30,9 +30,13 @@ from pathlib import Path
 
 REPO = "crossing96/Pub-Xel"
 INSTALLER_ASSET = "Pub-Xel_Installer.exe"
+UPDATE_LOG_URL = "https://github.com/crossing96/Pub-Xel/wiki/Update-Log"
 ROOT = Path(__file__).resolve().parents[1]
 DOWNLOAD_DIR = ROOT / "content" / "download"
 LATEST_ALIAS = "/download/latest/"
+UPDATE_LOG_FOOTER = (
+    f'\n\n---\n\n[View update log]({UPDATE_LOG_URL})\n'
+)
 TITLE_LATEST_RE = re.compile(
     r"^title:\s*[\"']?Version\s+(.+?)\s+\(latest\)[\"']?\s*$", re.M
 )
@@ -162,7 +166,7 @@ date: {page_date}
 
 ### **Patch Notes**
 {notes}
-"""
+{UPDATE_LOG_FOOTER}"""
 
 
 def demote_previous_latest(new_version: str) -> list[Path]:

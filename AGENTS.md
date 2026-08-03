@@ -58,6 +58,7 @@ python .\scripts\generate_download_page.py --tag vX.Y.Z --changelog-path ..\Pub-
 | Version page link | `.../releases/download/vX.Y.Z/Pub-Xel_Installer.exe` |
 | Notes | From Keep a Changelog headings in `Pub-Xel/CHANGELOG.md` |
 | Dates | Use real release dates (not fake future dates) so Hugo sorts newest first |
+| Footer | Every download page ends with `[View update log](https://github.com/crossing96/Pub-Xel/wiki/Update-Log)` |
 
 ## Local preview
 
