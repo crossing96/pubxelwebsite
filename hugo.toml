@@ -58,6 +58,11 @@ googleAnalytics = "G-QCHBQTC6WG"
   url = '/download/latest'
   weight = 23
 
+[[menu.main]]
+  name = 'Pub-Xel Wiki'
+  url = 'https://github.com/crossing96/Pub-Xel/wiki'
+  weight = 24
+
 [[menu.social]]
   name = 'GitHub'
   url = 'https://github.com/crossing96/Pub-Xel'

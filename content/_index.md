@@ -38,6 +38,7 @@ Built to assist reference management throughout your **career**, not just one pr
 
 - 🔍 [About the App](https://pubxel.org/introduction/)
 - 💾 [Download for Windows](https://pubxel.org/download/)
+- 📖 [Pub-Xel Wiki](https://github.com/crossing96/Pub-Xel/wiki)
 
 <hr />
 
